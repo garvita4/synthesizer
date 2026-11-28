@@ -1,7 +1,7 @@
-Part,Quantity,Unit Price (USD),Total (USD),Vendor,Link
-ESP32-S3-WROOM-1-N16R8 Module,1,4.37,4.37,Robu.in,https://robu.in/product/espressif-esp32-s3-wroom-1-n16r8-module/
-Custom PCB,1,45.98,45.98,Zbotic,https://zbotic.in/pcb-manufacturing/
-PAM8403 Amplifier,1,1.97,1.97,ICS India,https://lcscindia.com/part/C5122557
-Switches,5,2.11,10.55,Meckeys,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-optical-switch-pack/
-Inductor (Shielding),1,1.17,1.17,ICS India,https://lcscindia.com/part/C167216
-TOTAL,,,64.04,,
+Item,Qty,Supplier,Cost/item,Total Cost,link
+ESP32-S3-WROOM-1-N16R8 Module,1,robu.in,$4.37,$4.37,https://robu.in/product/espressif-esp32-s3-wroom-1-n16r8-module/ps://robu.in
+pcb,1,zbotic,$45.98,$45.98,https://zbotic.in/pcb-manufacturing/
+PAM8403,1,icscindia,$1.97,$1.97,https://lcscindia.com/part/C5122557
+switches,5,meckeys,$2.11,$10.55,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/gateron-optical-switch-pack/
+inductor,1,icscindia,$1.17,$1.17,https://lcscindia.com/part/C167216
+Estimated total shipping,1,,,$0.00,
