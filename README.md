@@ -7,9 +7,6 @@ I wanted a synth I could play anywhere without a laptop, so I designed the schem
 ![Final CAD Render 3](Images/CAD3.png)
 ![Final CAD Render 4](Images/CAD4.png)
 
-##  Collaboration & Attribution
-
-I built this with my friend **Mr. Chronos** (https://github.com/Chronos-03/MusicBoard).I was learning a lot of this from scratch, so we worked side by side in meet sessions and debugged each other's problems. That's why our files look so similar. The schematic is my own work. The PCB layout is Mr. Chronos's, i copied his and resolved all the errors..which is why my board is identical to his.
 
 ## Hardware features & design
 
